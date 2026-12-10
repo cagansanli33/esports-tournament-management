@@ -61,6 +61,18 @@ I chose esports tournament management as the subject of this project to combine 
 
 The application uses a local H2 database stored in the `data` directory.
 
+## Project Documentation
+
+The full 42-page project documentation covers:
+
+- Software requirements and business rules
+- Use case, class, activity and state diagrams
+- System architecture and database design
+- Graphical user interface prototypes
+- Implementation specifications
+
+[View Full Project Documentation (PDF)](docs/project-documentation.pdf)
+
 ## About the Project
 
 This project was developed for the Modelling and Analysis of Information Systems (MAS) course at PJAIT. It combines software requirements analysis, UML modelling, database design, business logic and graphical user interface development.
