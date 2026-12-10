@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.esports.tournamentmanager.controller.RegistrationsController"
+      styleClass="content">
+
+    <Label text="Registrations" styleClass="title"/>
+    <Label text="Organizer can review registration lifecycle status and perform allowed transitions." styleClass="subtitle"/>
+
+    <TableView fx:id="registrationTable" prefHeight="430" styleClass="table-view">
+        <columns>
+            <TableColumn fx:id="tournamentColumn" text="Tournament" prefWidth="230"/>
+            <TableColumn fx:id="teamColumn" text="Team" prefWidth="180"/>
+            <TableColumn fx:id="registrationDateColumn" text="Registration Date" prefWidth="150"/>
+            <TableColumn fx:id="paymentDeadlineColumn" text="Payment Deadline" prefWidth="150"/>
+            <TableColumn fx:id="paymentStatusColumn" text="Payment Status" prefWidth="140"/>
+            <TableColumn fx:id="statusColumn" text="Registration Status" prefWidth="160"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="12">
+        <Button text="Approve Selected" onAction="#approveSelectedRegistration" styleClass="primary-button"/>
+        <Button text="Reject Selected" onAction="#rejectSelectedRegistration" styleClass="primary-button"/>
+        <Button text="Check In Selected" onAction="#checkInSelectedRegistration" styleClass="primary-button"/>
+    </HBox>
+
+    <Label fx:id="messageLabel" styleClass="message-label"/>
+
+</VBox>

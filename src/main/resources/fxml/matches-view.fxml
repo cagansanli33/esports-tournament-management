@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.esports.tournamentmanager.controller.MatchesController"
+      styleClass="content">
+
+    <Label text="Matches" styleClass="title"/>
+    <Label text="Generate and view scheduled tournament matches from checked-in teams." styleClass="subtitle"/>
+
+    <HBox spacing="12">
+        <ComboBox fx:id="tournamentComboBox" prefWidth="420"/>
+        <Button text="Generate Match" onAction="#generateMatch" styleClass="primary-button"/>
+    </HBox>
+
+    <TableView fx:id="matchTable" prefHeight="430" styleClass="table-view">
+        <columns>
+            <TableColumn fx:id="tournamentColumn" text="Tournament" prefWidth="230"/>
+            <TableColumn fx:id="firstTeamColumn" text="First Team" prefWidth="170"/>
+            <TableColumn fx:id="secondTeamColumn" text="Second Team" prefWidth="170"/>
+            <TableColumn fx:id="scheduledDateColumn" text="Scheduled Date" prefWidth="180"/>
+            <TableColumn fx:id="statusColumn" text="Status" prefWidth="130"/>
+            <TableColumn fx:id="resultColumn" text="Result" prefWidth="130"/>
+            <TableColumn fx:id="venueColumn" text="Venue / Online" prefWidth="170"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="messageLabel" styleClass="message-label"/>
+
+</VBox>

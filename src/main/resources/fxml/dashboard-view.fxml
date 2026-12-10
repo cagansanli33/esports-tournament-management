@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="24"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.esports.tournamentmanager.controller.DashboardController"
+      styleClass="content">
+
+    <VBox spacing="6">
+        <Label fx:id="titleLabel" styleClass="title"/>
+        <Label text="Overview of tournament registrations, payments, teams, and matches." styleClass="subtitle"/>
+    </VBox>
+
+    <HBox spacing="16">
+        <VBox spacing="6" styleClass="dashboard-card">
+            <Label text="Teams" styleClass="card-title"/>
+            <Label fx:id="teamsCountLabel" styleClass="card-number"/>
+        </VBox>
+
+        <VBox spacing="6" styleClass="dashboard-card">
+            <Label text="Tournaments" styleClass="card-title"/>
+            <Label fx:id="tournamentsCountLabel" styleClass="card-number"/>
+        </VBox>
+
+        <VBox spacing="6" styleClass="dashboard-card">
+            <Label text="Registrations" styleClass="card-title"/>
+            <Label fx:id="registrationsCountLabel" styleClass="card-number"/>
+        </VBox>
+
+        <VBox spacing="6" styleClass="dashboard-card">
+            <Label text="Payments" styleClass="card-title"/>
+            <Label fx:id="paymentsCountLabel" styleClass="card-number"/>
+        </VBox>
+
+        <VBox spacing="6" styleClass="dashboard-card">
+            <Label text="Matches" styleClass="card-title"/>
+            <Label fx:id="matchesCountLabel" styleClass="card-number"/>
+        </VBox>
+    </HBox>
+
+    <VBox spacing="12">
+        <Label text="Available Tournaments" styleClass="section-title"/>
+        <TableView fx:id="tournamentTable" prefHeight="360" styleClass="table-view">
+            <columns>
+                <TableColumn fx:id="nameColumn" text="Tournament" prefWidth="260"/>
+                <TableColumn fx:id="gameColumn" text="Game" prefWidth="180"/>
+                <TableColumn fx:id="deadlineColumn" text="Registration Deadline" prefWidth="200"/>
+                <TableColumn fx:id="feeColumn" text="Fee" prefWidth="120"/>
+                <TableColumn fx:id="capacityColumn" text="Capacity" prefWidth="140"/>
+            </columns>
+        </TableView>
+    </VBox>
+
+</VBox>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.esports.tournamentmanager.controller.SponsorsController"
+      styleClass="content">
+
+    <Label text="Sponsors" styleClass="title"/>
+    <Label text="View sponsorship relationships between sponsors and tournaments." styleClass="subtitle"/>
+
+    <TableView fx:id="sponsorshipTable" prefHeight="460" styleClass="table-view">
+        <columns>
+            <TableColumn fx:id="sponsorNameColumn" text="Sponsor" prefWidth="180"/>
+            <TableColumn fx:id="sponsorEmailColumn" text="Contact Email" prefWidth="260"/>
+            <TableColumn fx:id="tournamentColumn" text="Tournament" prefWidth="250"/>
+            <TableColumn fx:id="typeColumn" text="Sponsorship Type" prefWidth="170"/>
+            <TableColumn fx:id="valueColumn" text="Value" prefWidth="120"/>
+            <TableColumn fx:id="startDateColumn" text="Start Date" prefWidth="130"/>
+        </columns>
+    </TableView>
+
+</VBox>
